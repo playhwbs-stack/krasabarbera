@@ -187,6 +187,9 @@ h1, h2, h3, h4, h5, h6 {
     position: relative;
     overflow: hidden;
 }
+.btn-text-mobile {
+    display: none;
+}
 .btn::before {
     content: '';
     position: absolute;
@@ -1771,6 +1774,24 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 768px) {
+    .btn-text-desktop {
+        display: none;
+    }
+    .btn-text-mobile {
+        display: inline;
+    }
+    .main-header .btn {
+        padding: 8px 14px;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+    .header-actions {
+        gap: 10px;
+    }
+    .logo {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
     .hero-section {
         padding-top: 100px;
     }
